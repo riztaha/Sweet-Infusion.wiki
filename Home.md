@@ -7,40 +7,40 @@ For inspiration check out how Ritual works, but keep in mind that's implemented 
 
 ## Stack Requirements
 Your projects must use:
-ES6 for server-side (NodeJS) code
-NodeJS
-Express
-RESTful routes
-One or more CSS or UI "framework"s:
-jQuery
-A CSS preprocessor such as SASS, Stylus, or PostCSS for styling -- or CSS Custom properties and no CSS preprocessor
-PostgreSQL and pg (with promises) for DBMS
-git for version control
+* ES6 for server-side (NodeJS) code
+* NodeJS
+* Express
+* RESTful routes
+* One or more CSS or UI "framework"s:
+* jQuery
+* A CSS preprocessor such as SASS, Stylus, or PostCSS for styling -- or CSS Custom properties and no CSS preprocessor
+* PostgreSQL and pg (with promises) for DBMS
+* git for version control
  
 -----------------------------------------------------------------------------------------------------
 ## User Story
 
 As a customer, I want to-----, because——
 See location of DESSERT restaurant
-1) Pick the choice of food/drink 
-2) Go to the order page and (enter their cellphone number, placing the order)
-3) Send order details to user’s email/text
-3+6) Client receives order status when it is ready (via SMS)
-Nice to have - Make a payment
-Nice to have - Track the order 
-Nice to have - Remind user via SMS when to leave their house to pick up the order in time (choose if they are walking, biking, driving to see estimated time to arrive at location) 
-Nice to have - user login 
-Nice to have - adding favourite food/ save for later 
+* 1) Pick the choice of food/drink 
+* 2) Go to the order page and (enter their cellphone number, placing the order)
+* 3) Send order details to user’s email/text
+* 3+6) Client receives order status when it is ready (via SMS)
+* Nice to have - Make a payment
+* Nice to have - Track the order 
+* Nice to have - Remind user via SMS when to leave their house to pick up the order in time (choose if they are walking, biking, driving to see estimated time to arrive at location) 
+* Nice to have - user login 
+* Nice to have - adding favourite food/ save for later 
 
 
 As a restaurant, I want to ———, because ———
-4) Receive notification of pending order - See when order is placed
-5) Be able to give an estimated time of when food will be ready
-Nice to have - Accept payment
-Nice to have - Login to edit the menu/prices
-Nice to have - Create a menu
-Nice to have - Edit / Delete the menu
-Nice to have - Royalty program for repeat customers
+* 4) Receive notification of pending order - See when order is placed
+* 5) Be able to give an estimated time of when food will be ready
+* Nice to have - Accept payment
+* Nice to have - Login to edit the menu/prices
+* Nice to have - Create a menu
+* Nice to have - Edit / Delete the menu
+* Nice to have - Royalty program for repeat customers
 
 -----------------------------------------------------------------------------------------------------
 ERD - https://www.lucidchart.com/documents/edit/6ec15ef3-b3b4-4690-99f3-e2c6623ce9a6/0_0?shared=true
